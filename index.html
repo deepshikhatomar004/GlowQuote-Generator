@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowQuote Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <header class="topbar">
+    <div class="brand-wrap">
+      <div class="brand">GlowQuote</div>
+      <p class="brand-sub">API based quote generator</p>
+    </div>
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙 Dark Mode</button>
+  </header>
+
+  <main class="app-shell">
+    <section class="intro-panel glass-card">
+      <span class="badge">Student Friendly Project</span>
+      <h1>Responsive Quote Generator with Light & Dark Mode</h1>
+      <p>
+        A modern quote generator built using HTML, CSS, and JavaScript with a
+        clean premium UI, live API integration, smooth animations, and quick actions
+        like copy, refresh, and share.
+      </p>
+
+      <div class="feature-list">
+        <div class="feature-chip">Live API Quote</div>
+        <div class="feature-chip">Responsive Layout</div>
+        <div class="feature-chip">Copy Quote</div>
+        <div class="feature-chip">Tweet Quote</div>
+      </div>
+    </section>
+
+    <section class="quote-panel glass-card">
+      <div class="quote-top">
+        <span class="mini-badge">Fresh Inspiration</span>
+        <div id="status" class="status">Ready</div>
+      </div>
+
+      <div class="quote-icon">“</div>
+
+      <blockquote class="quote-box">
+        <p id="quoteText">Click on the button below to generate a fresh quote.</p>
+        <footer id="quoteAuthor">— Your next inspiration</footer>
+      </blockquote>
+
+      <div class="action-row">
+        <button id="newQuoteBtn" class="btn btn-primary">✨ New Quote</button>
+        <button id="copyBtn" class="btn btn-secondary">📋 Copy</button>
+        <button id="tweetBtn" class="btn btn-secondary">🐦 Share</button>
+      </div>
+
+      <div class="credit-row">
+        <span>Powered by DummyJSON Quotes API</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
